@@ -1,4 +1,4 @@
 
 
-1. niteCTF - (2026) 183th place
-2. BackdoorCTF - (2026) 50th place 
+1. niteCTF - (2026) 183rd place
+2. BackdoorCTF - (2026) 50th place
